@@ -1,3 +1,5 @@
+"use client";
+
 export default function Contact() {
   return (
     <section className="py-24 px-6 bg-surface-container-high relative overflow-hidden" id="contact">
